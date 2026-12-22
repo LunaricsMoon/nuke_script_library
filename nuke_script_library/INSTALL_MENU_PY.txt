@@ -1,0 +1,3 @@
+# Add these lines to your ~/.nuke/menu.py:
+import nuke_script_library
+nuke_script_library.register_menu()
