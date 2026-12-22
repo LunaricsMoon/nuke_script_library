@@ -53,6 +53,7 @@ nuke_script_library.setup()
 
 4. Restart Foundry Nuke. Open the library anytime with **`Alt+L`** or via the top menu **Scripts -> Nuke Script Library**, or dock the **Script Library** panel via **Windows -> Custom -> Script Library**.
 
+Compatibility: Tested on Foundry Nuke 17.1v3 (Windows, PySide6) and supports Nuke 13–17 (PySide2 / PySide6).
 ---
 
 ## Cloud Backup & Multi-PC Sync via Virtual Drive
